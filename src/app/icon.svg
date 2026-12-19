@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mm-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1424" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+    <linearGradient id="mm-stroke" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="mm-text" x1="12" y1="18" x2="52" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#mm-bg)" stroke="url(#mm-stroke)" stroke-width="3" />
+  <path
+    d="M13 44V20h5.4l6.1 13.8L30.6 20H36v24h-4.6V28.4L26.2 40h-3.4l-5.2-11.6V44H13Zm25.5 0V20h5.4l6.1 13.8L56.1 20H61.5v24h-4.6V28.4L51.7 40h-3.4l-5.2-11.6V44h-4.6Z"
+    transform="translate(-4.5 0)"
+    fill="url(#mm-text)"
+  />
+</svg>
